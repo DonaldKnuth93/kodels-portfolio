@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"\nimport subprocess\nresult = subprocess.run\\(['mdls', '/Users/killua93/Downloads/Kodel_Bahram_CV-4.pdf'], capture_output=True, text=True\\)\nprint\\(result.stdout[:2000]\\)\n\")",
+      "Bash(sshpass -p '@bm7XxvFe2uxrdiH' ssh -p 65002 -o StrictHostKeyChecking=no u792994302@82.198.229.4 'ls -la ~/domains/')",
+      "Bash(sshpass -p '@bm7XxvFe2uxrdiH' ssh -p 65002 -o StrictHostKeyChecking=no u792994302@82.198.229.4 'ls -la ~/domains/kodelbahram.ch/')",
+      "Bash(sshpass -p '@bm7XxvFe2uxrdiH' ssh -p 65002 -o StrictHostKeyChecking=no u792994302@82.198.229.4 'ls -la ~/domains/kodelbahram.ch/public_html/')",
+      "Bash(sshpass -p '@bm7XxvFe2uxrdiH' scp -P 65002 -o StrictHostKeyChecking=no -r \"/Users/killua93/WebstormProjects/Kodel's Portfolio/dist/\"* u792994302@82.198.229.4:~/domains/kodelbahram.ch/public_html/)",
+      "Bash(sshpass -p '@bm7XxvFe2uxrdiH' ssh -p 65002 -o StrictHostKeyChecking=no u792994302@82.198.229.4 'rm -f ~/domains/kodelbahram.ch/public_html/default.php && ls -la ~/domains/kodelbahram.ch/public_html/')",
+      "Bash(sshpass -p '@bm7XxvFe2uxrdiH' ssh -p 65002 -o StrictHostKeyChecking=no u792994302@82.198.229.4 'rm -rf ~/domains/kodelbahram.ch/public_html/assets' && sshpass -p '@bm7XxvFe2uxrdiH' scp -P 65002 -o StrictHostKeyChecking=no -r \"/Users/killua93/WebstormProjects/Kodel's Portfolio/dist/\"* u792994302@82.198.229.4:~/domains/kodelbahram.ch/public_html/)",
+      "Bash(dig kodelbahram.ch +short 2>/dev/null || nslookup kodelbahram.ch 2>/dev/null)",
+      "Bash(nslookup kodelbahram.ch 8.8.8.8)",
+      "Bash(nslookup connectly24.com 8.8.8.8 2>/dev/null | grep -A2 \"Name:\")",
+      "Bash(nslookup holylandiraq.com 8.8.8.8 2>/dev/null)",
+      "Bash(nslookup finwolf.ch 8.8.8.8 2>/dev/null)",
+      "Bash(curl -s --max-time 10 https://kodelbahram.ch | head -20)",
+      "Bash(curl -I --max-time 10 https://kodelbahram.ch/assets/ 2>&1 | head -5)",
+      "Bash(curl -I --max-time 10 \"https://kodelbahram.ch/assets/index-SnOBw3Lh.js\" 2>&1 | head -10)",
+      "Bash(curl -I --max-time 10 \"https://kodelbahram.ch/assets/index-Bo0WSpAl.css\" 2>&1 | head -10)",
+      "Bash(ssh -p 65002 u792994302@82.198.229.4 \"ls -la /home/u792994302/domains/kodelbahram.ch/public_html/kodel-portrait.jpg\" 2>&1)",
+      "Bash(ssh -p 65002 u792994302@82.198.229.4 \"chmod 644 /home/u792994302/domains/kodelbahram.ch/public_html/kodel-portrait.jpg\" 2>&1)",
+      "Bash(ssh -p 65002 u792994302@82.198.229.4 \"cat /home/u792994302/domains/kodelbahram.ch/public_html/.htaccess 2>/dev/null || echo 'No .htaccess found'\" 2>&1)",
+      "Bash(dig kodelbahram.ch +short 2>&1)",
+      "Bash(curl -sI https://kodelbahram.ch 2>&1 | head -20)",
+      "Bash(ssh -p 65002 u792994302@82.198.229.4 \"find /home/u792994302/domains/kodelbahram.ch -name '.htpasswd' -o -name '.htaccess' | xargs ls -la 2>/dev/null\" 2>&1)",
+      "Bash(ssh -p 65002 u792994302@82.198.229.4 \"cat /home/u792994302/domains/kodelbahram.ch/.htaccess 2>/dev/null || echo 'none'\" 2>&1)",
+      "Bash(curl -s https://kodelbahram.ch --resolve kodelbahram.ch:443:82.198.229.4 -o /dev/null -w \"HTTP %{http_code} from %{remote_ip}\" 2>&1)",
+      "Bash(cd \"/Users/killua93/WebstormProjects/Kodel's Portfolio\" && xxd src/i18n.tsx | head -1)",
+      "Bash(ssh -p 65002 u792994302@82.198.229.4 \"chmod 644 /home/u792994302/domains/kodelbahram.ch/public_html/kodel-portrait.jpg /home/u792994302/domains/kodelbahram.ch/public_html/og-image.png /home/u792994302/domains/kodelbahram.ch/public_html/og-image.svg\" 2>&1)",
+      "Bash(gh auth status 2>&1)",
+      "Bash(gh auth switch --user DonaldKnuth93 2>&1)",
+      "Bash(cd \"/Users/killua93/WebstormProjects/Kodel's Portfolio\" && git add -A && git commit -m \"$\\(cat <<'EOF'\nInitial commit: Kodel Bahram executive portfolio\n\nCo-Authored-By: Claude Opus 4.6 <noreply@anthropic.com>\nEOF\n\\)\")"
+    ]
+  }
+}

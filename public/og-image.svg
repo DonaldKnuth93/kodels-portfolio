@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#161E54"/>
+  <rect x="0" y="0" width="1200" height="6" fill="#F16D34"/>
+  <text x="100" y="260" font-family="Inter, system-ui, sans-serif" font-weight="800" font-size="72" fill="white">Kodel Bahram</text>
+  <text x="100" y="330" font-family="Inter, system-ui, sans-serif" font-weight="300" font-size="36" fill="#BBE0EF">Managing Director</text>
+  <text x="100" y="420" font-family="Inter, system-ui, sans-serif" font-weight="400" font-size="28" fill="#FF986A">I build revenue where others see limits.</text>
+  <text x="100" y="540" font-family="Inter, system-ui, sans-serif" font-weight="400" font-size="22" fill="#828C99">kodelbahram.ch</text>
+  <circle cx="1060" cy="400" r="80" fill="#F16D34" opacity="0.15"/>
+  <circle cx="1100" cy="300" r="50" fill="#BBE0EF" opacity="0.1"/>
+</svg>
